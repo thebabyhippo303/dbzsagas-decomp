@@ -5,10 +5,10 @@
   "total_functions": 9961,
   "named_functions": 9281,
   "unnamed_functions": 680,
-  "matched_functions": 6636,
-  "unmatched_functions": 3325,
-  "matched_percent_functions": 66.62,
+  "matched_functions": 6646,
+  "unmatched_functions": 3315,
+  "matched_percent_functions": 66.72,
   "total_code_bytes": 3161132,
-  "matched_code_bytes": 991716,
-  "matched_percent_bytes": 31.37
+  "matched_code_bytes": 993244,
+  "matched_percent_bytes": 31.42
 }

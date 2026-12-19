@@ -8,10 +8,10 @@ A matching C decompilation repository for **Dragon Ball Z: Sagas** (Nintendo Gam
 
 | Metric | Count | Percent |
 |---|---:|---:|
-| **Functions matched (pure C)** | **6,636 / 9,961** | **66.62%** |
-| **Functions remaining (TODO stubs)** | **3,325 / 9,961** | **33.38%** |
+| **Functions matched (pure C)** | **6,646 / 9,961** | **66.72%** |
+| **Functions remaining (TODO stubs)** | **3,315 / 9,961** | **33.28%** |
 | **Functions named** | **9,281 / 9,961** | **93.17%** |
-| **Code bytes matched** | **991,716 / 3,161,132** | **31.37%** |
+| **Code bytes matched** | **993,244 / 3,161,132** | **31.42%** |
 
 See [progress/SUMMARY.md](progress/SUMMARY.md) for the per-class breakdown and [progress/functions.tsv](progress/functions.tsv) for the full 9,961-function table.
 
@@ -39,8 +39,8 @@ PRODG_DIR=/path/to/prodg_393 python3 tools/verify.py --compile-all
 - `config/GZEE70/splits.txt` — Section and SDK splits.
 - `config/GZEE70/config.yml` — `dtk` project config.
 - `src/<Class>/<Method>.c` — Every one of the 9,961 functions has its own file:
-  - **Matched functions (6,636):** Pure C matching SN Systems ProDG 3.9.3 (`-O2`).
-  - **Unmatched functions (3,325):** Clean "fill-in-the-blank" stub files containing the address, byte size, section, and target compiler.
+  - **Matched functions (6,646):** Pure C matching SN Systems ProDG 3.9.3 (`-O2`).
+  - **Unmatched functions (3,315):** Clean "fill-in-the-blank" stub files containing the address, byte size, section, and target compiler.
   - Non-class functions live in `src/global/`; unnamed functions live in `src/unnamed/`.
 - `docs/COMPILER.md` — SN ProDG 3.9.3 & Dolphin SDK (MWCC) compiler notes.
 - `tools/dtk-patches/` — `dtk` 1.8.4 patch for SN ProDG trap words.
