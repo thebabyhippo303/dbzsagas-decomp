@@ -853,7 +853,7 @@ addr	size	section	name	class	compiler	status	file
 0x8004C9AC	0xB0	.text	MenuLoop__ResetSplashDisplay	MenuLoop	ProDG 3.9.3 -O2	matched	src/MenuLoop/ResetSplashDisplay.c
 0x8004CA5C	0x80	.text	MenuLoop__FinishCopyrightSplash	MenuLoop	ProDG 3.9.3 -O2	matched	src/MenuLoop/FinishCopyrightSplash.c
 0x8004CADC	0x15C	.text	MenuLoop__ShowCopyrightSplash	MenuLoop	ProDG 3.9.3 -O2	matched	src/MenuLoop/ShowCopyrightSplash.c
-0x8004CC38	0xB4	.text	MenuLoop__UpdateCopyrightSplashFade	MenuLoop	ProDG 3.9.3 -O2	unmatched	src/MenuLoop/UpdateCopyrightSplashFade.c
+0x8004CC38	0xB4	.text	MenuLoop__UpdateCopyrightSplashFade	MenuLoop	ProDG 3.9.3 -O2	matched	src/MenuLoop/UpdateCopyrightSplashFade.c
 0x8004CCEC	0x8	.text	fn_8004CCEC	unnamed	ProDG 3.9.3 -O2	unmatched	src/unnamed/fn_8004CCEC.c
 0x8004CCF4	0x4	.text	fn_8004CCF4	unnamed	ProDG 3.9.3 -O2	unmatched	src/unnamed/fn_8004CCF4.c
 0x8004CCF8	0x10	.text	MenuLoop__MarkComplete	MenuLoop	ProDG 3.9.3 -O2	matched	src/MenuLoop/MarkComplete.c
@@ -3198,7 +3198,7 @@ addr	size	section	name	class	compiler	status	file
 0x801284C4	0x5C	.text	PersistentData__SetPlayerSensuBeans	PersistentData	ProDG 3.9.3 -O2	matched	src/PersistentData/SetPlayerSensuBeans.c
 0x80128520	0x5C	.text	PersistentData__GetPlayerSensuBeans	PersistentData	ProDG 3.9.3 -O2	matched	src/PersistentData/GetPlayerSensuBeans.c
 0x8012857C	0x4	.text	fn_8012857C	unnamed	ProDG 3.9.3 -O2	unmatched	src/unnamed/fn_8012857C.c
-0x80128580	0x78	.text	Options__SetSoundVolume	Options	ProDG 3.9.3 -O2	unmatched	src/Options/SetSoundVolume.c
+0x80128580	0x78	.text	Options__SetSoundVolume	Options	ProDG 3.9.3 -O2	matched	src/Options/SetSoundVolume.c
 0x801285F8	0x30	.text	Options__GetSoundVolume	Options	ProDG 3.9.3 -O2	matched	src/Options/GetSoundVolume.c
 0x80128628	0x8C	.text	Options__SetMusicVolume	Options	ProDG 3.9.3 -O2	matched	src/Options/SetMusicVolume.c
 0x801286B4	0x30	.text	Options__GetMusicVolume	Options	ProDG 3.9.3 -O2	matched	src/Options/GetMusicVolume.c
@@ -5223,7 +5223,7 @@ addr	size	section	name	class	compiler	status	file
 0x8019C46C	0x568	.text	Voice3D__ComputeSpatialization	Voice3D	ProDG 3.9.3 -O2	unmatched	src/Voice3D/ComputeSpatialization.c
 0x8019C9D4	0x54	.text	Voice3D__ApplySpatialization	Voice3D	ProDG 3.9.3 -O2	matched	src/Voice3D/ApplySpatialization.c
 0x8019CA28	0x8	.text	Voice__GetGroup	Voice	ProDG 3.9.3 -O2	matched	src/Voice/GetGroup.c
-0x8019CA30	0xB0	.text	Voice__Construct	Voice	ProDG 3.9.3 -O2	unmatched	src/Voice/Construct.c
+0x8019CA30	0xB0	.text	Voice__Construct	Voice	ProDG 3.9.3 -O2	matched	src/Voice/Construct.c
 0x8019CAE0	0x4C	.text	Voice__Destroy	Voice	ProDG 3.9.3 -O2	matched	src/Voice/Destroy.c
 0x8019CB2C	0x8	.text	Voice__GetOwnerPlayer	Voice	ProDG 3.9.3 -O2	matched	src/Voice/GetOwnerPlayer.c
 0x8019CB34	0x8	.text	Voice__GetSoundDef	Voice	ProDG 3.9.3 -O2	matched	src/Voice/GetSoundDef.c
@@ -5242,7 +5242,7 @@ addr	size	section	name	class	compiler	status	file
 0x8019CD08	0x70	.text	Voice__Update	Voice	ProDG 3.9.3 -O2	matched	src/Voice/Update.c
 0x8019CD78	0x68	.text	Voice__SetVolume	Voice	ProDG 3.9.3 -O2	matched	src/Voice/SetVolume.c
 0x8019CDE0	0x34	.text	Voice__GetComputedVolume	Voice	ProDG 3.9.3 -O2	matched	src/Voice/GetComputedVolume.c
-0x8019CE14	0xA4	.text	Voice__SetVolumeAndPitch	Voice	ProDG 3.9.3 -O2	unmatched	src/Voice/SetVolumeAndPitch.c
+0x8019CE14	0xA4	.text	Voice__SetVolumeAndPitch	Voice	ProDG 3.9.3 -O2	matched	src/Voice/SetVolumeAndPitch.c
 0x8019CEB8	0x38	.text	Voice__SetPitch	Voice	ProDG 3.9.3 -O2	matched	src/Voice/SetPitch.c
 0x8019CEF0	0x8	.text	Voice__SetHandle	Voice	ProDG 3.9.3 -O2	matched	src/Voice/SetHandle.c
 0x8019CEF8	0x8	.text	Voice__GetHandle	Voice	ProDG 3.9.3 -O2	matched	src/Voice/GetHandle.c
@@ -5657,7 +5657,7 @@ addr	size	section	name	class	compiler	status	file
 0x801D4BD0	0xC	.text	CollideArray8__GetName	CollideArray8	ProDG 3.9.3 -O2	matched	src/CollideArray8/GetName.c
 0x801D4BDC	0x54	.text	CollideArray8__AppendDescription	CollideArray8	ProDG 3.9.3 -O2	matched	src/CollideArray8/AppendDescription.c
 0x801D4C30	0x2C	.text	Collide__ConstructStatics	Collide	ProDG 3.9.3 -O2	matched	src/Collide/ConstructStatics.c
-0x801D4C5C	0x70	.text	Controller__Construct	Controller	ProDG 3.9.3 -O2	unmatched	src/Controller/Construct.c
+0x801D4C5C	0x70	.text	Controller__Construct	Controller	ProDG 3.9.3 -O2	matched	src/Controller/Construct.c
 0x801D4CCC	0x2D8	.text	Controller__IsAnyButtonReleased	Controller	ProDG 3.9.3 -O2	matched	src/Controller/IsAnyButtonReleased.c
 0x801D4FA4	0x44	.text	Controller__IsSoftResetComboHeld	Controller	ProDG 3.9.3 -O2	matched	src/Controller/IsSoftResetComboHeld.c
 0x801D4FE8	0x5C	.text	Controller__HasAnyInput	Controller	ProDG 3.9.3 -O2	matched	src/Controller/HasAnyInput.c
@@ -5929,7 +5929,7 @@ addr	size	section	name	class	compiler	status	file
 0x801DF194	0x12C	.text	ActorList__Remove	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/Remove.c
 0x801DF2C0	0xA4	.text	ActorList__Clear	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/Clear.c
 0x801DF364	0x64	.text	ActorList__ProcessCollisions	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/ProcessCollisions.c
-0x801DF3C8	0xB4	.text	ActorList__StepPhysics	ActorList	ProDG 3.9.3 -O2	unmatched	src/ActorList/StepPhysics.c
+0x801DF3C8	0xB4	.text	ActorList__StepPhysics	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/StepPhysics.c
 0x801DF47C	0x64	.text	ActorList__UpdateCollisionBounds	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/UpdateCollisionBounds.c
 0x801DF4E0	0x58	.text	ActorList__UpdateAnimations	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/UpdateAnimations.c
 0x801DF538	0x88	.text	ActorList__DestroyExpired	ActorList	ProDG 3.9.3 -O2	matched	src/ActorList/DestroyExpired.c
@@ -7251,7 +7251,7 @@ addr	size	section	name	class	compiler	status	file
 0x802485C4	0x70	.text	VertexStream__SetNormalArray	VertexStream	ProDG 3.9.3 -O2	matched	src/VertexStream/SetNormalArray.c
 0x80248634	0x94	.text	VertexStream__SetTexCoordArray	VertexStream	ProDG 3.9.3 -O2	matched	src/VertexStream/SetTexCoordArray.c
 0x802486C8	0x610	.text	VertexStream__Draw	VertexStream	ProDG 3.9.3 -O2	unmatched	src/VertexStream/Draw.c
-0x80248CD8	0xC0	.text	MatrixStack__Initialize	MatrixStack	ProDG 3.9.3 -O2	unmatched	src/MatrixStack/Initialize.c
+0x80248CD8	0xC0	.text	MatrixStack__Initialize	MatrixStack	ProDG 3.9.3 -O2	matched	src/MatrixStack/Initialize.c
 0x80248D98	0x4	.text	MatrixStack__OnGfxInitialize	MatrixStack	ProDG 3.9.3 -O2	matched	src/MatrixStack/OnGfxInitialize.c
 0x80248D9C	0x88	.text	MatrixStack__LoadIdentity	MatrixStack	ProDG 3.9.3 -O2	matched	src/MatrixStack/LoadIdentity.c
 0x80248E24	0x9C	.text	MatrixStack__Load	MatrixStack	ProDG 3.9.3 -O2	matched	src/MatrixStack/Load.c
@@ -7747,13 +7747,13 @@ addr	size	section	name	class	compiler	status	file
 0x80262D78	0x68	.text	BaseMenu__AddFunctionItem	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/AddFunctionItem.c
 0x80262DE0	0x70	.text	BaseMenu__AddFunctionWithArgItem	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/AddFunctionWithArgItem.c
 0x80262E50	0x7C	.text	BaseMenu__AddMethodItem	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/AddMethodItem.c
-0x80262ECC	0x84	.text	BaseMenu__AddMethodWithArgItem	BaseMenu	ProDG 3.9.3 -O2	unmatched	src/BaseMenu/AddMethodWithArgItem.c
+0x80262ECC	0x84	.text	BaseMenu__AddMethodWithArgItem	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/AddMethodWithArgItem.c
 0x80262F50	0x24	.text	BaseMenu__SetLabel	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetLabel.c
 0x80262F74	0x18	.text	BaseMenu__SetCallback	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetCallback.c
 0x80262F8C	0x48	.text	BaseMenu__SetFunction	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetFunction.c
 0x80262FD4	0x50	.text	BaseMenu__SetFunctionWithArg	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetFunctionWithArg.c
 0x80263024	0x58	.text	BaseMenu__SetMethod	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetMethod.c
-0x8026307C	0x58	.text	BaseMenu__SetMethodWithArg	BaseMenu	ProDG 3.9.3 -O2	unmatched	src/BaseMenu/SetMethodWithArg.c
+0x8026307C	0x58	.text	BaseMenu__SetMethodWithArg	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/SetMethodWithArg.c
 0x802630D4	0x38	.text	BaseMenu__ResetState	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/ResetState.c
 0x8026310C	0xE8	.text	BaseMenu__Execute	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/Execute.c
 0x802631F4	0xC	.text	BaseMenu__BeginSubmenu	BaseMenu	ProDG 3.9.3 -O2	matched	src/BaseMenu/BeginSubmenu.c
@@ -9825,7 +9825,7 @@ addr	size	section	name	class	compiler	status	file
 0x802F7F74	0x54	.text	RADTimer__RemoveCallbacks2	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/RemoveCallbacks2.c
 0x802F7FC8	0x70	.text	RADTimer__TryLock	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/TryLock.c
 0x802F8038	0x40	.text	RADTimer__Lock	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/Lock.c
-0x802F8078	0xB8	.text	RADTimer__Unlock	RADTimer	ProDG 3.9.3 -O2	unmatched	src/RADTimer/Unlock.c
+0x802F8078	0xB8	.text	RADTimer__Unlock	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/Unlock.c
 0x802F8130	0x94	.text	RADTimer__TryLockCallback	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/TryLockCallback.c
 0x802F81C4	0x6C	.text	RADTimer__LockCallback	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/LockCallback.c
 0x802F8230	0x3C	.text	RADTimer__LockCallbacks2	RADTimer	ProDG 3.9.3 -O2	matched	src/RADTimer/LockCallbacks2.c
