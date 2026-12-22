@@ -1,0 +1,41 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dragon Ball Z: Sagas",
+  "wikidata": "Q2570635",
+  "system": "GameCube",
+  "type": "decomp",
+  "original": {
+    "region": "USA",
+    "serial": "GZEE70"
+  },
+  "project": "Dragon Ball Z: Sagas Decompilation",
+  "status": "in-progress",
+  "targets": [
+    "GameCube"
+  ],
+  "toolchain": [
+    "Kintoun"
+  ],
+  "approach": "Matching C decompilation of GameCube main.dol verified against SN ProDG 3.9.3",
+  "maintainers": [
+    {
+      "name": "thebabyhippo303",
+      "link": "https://github.com/thebabyhippo303"
+    },
+    {
+      "name": "Animorph Allocations",
+      "link": "https://nimbusrecomp.org/"
+    }
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://nimbusrecomp.org/"
+    }
+  ],
+  "tags": [
+    "matching-decomp",
+    "gamecube"
+  ],
+  "notes": "Matching C decompilation of Dragon Ball Z: Sagas (GameCube, USA). 6,636 of 9,961 functions (66.62%) matched in pure C with 9,281 functions named (93.17%) and 31.37% of code bytes matched. Bring your own original main.dol."
+}
